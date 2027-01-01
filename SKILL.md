@@ -1,6 +1,7 @@
 ---
 name: language-learner
 description: "Apprendre un langage de programmation en le pratiquant, puis en tirer une skill <langage>-ultime (pièges, problèmes, bonnes pratiques) pour une autre session IA. Utiliser quand l'utilisateur veut que l'agent s'entraîne à un langage ou le maîtrise, ou qu'il crée une skill de codage pour un langage."
+argument-hint: "[langage à apprendre]"
 ---
 
 # Language learner
@@ -8,6 +9,12 @@ description: "Apprendre un langage de programmation en le pratiquant, puis en ti
 Le livrable est une skill `<langage>-ultime` qu'une session neuve, sans mémoire de celle-ci, suit pour bien coder. Sa matière vient du **journal des pièges** : ce qui a réellement échoué pendant l'entraînement.
 
 Répondre dans la langue de l'utilisateur.
+
+## 0. Le langage
+
+L'appel donne le langage (`/language-learner Go`, ou nommé dans la demande) : passer à l'étape 1.
+
+Appel sans langage : demander lequel apprendre, en une question courte et naturelle, par exemple « Quel langage voulez-vous que j'apprenne ? », puis attendre la réponse. Ne rien lancer avant, et ne pas le deviner d'après le dossier ouvert.
 
 ## 1. Cadrer
 

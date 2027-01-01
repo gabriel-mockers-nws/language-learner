@@ -96,9 +96,13 @@ git clone https://github.com/gabriel-mockers-nws/language-learner.git ~/.claude/
 
 ## Utilisation
 
+Donnez le langage avec l'appel :
+
 ```text
 /language-learner Go, une heure d'entraînement
 ```
+
+Appelée seule (`/language-learner`), la skill vous demande d'abord quel langage apprendre, puis attend votre réponse.
 
 Ou en langage courant :
 
