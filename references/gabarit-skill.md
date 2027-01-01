@@ -8,7 +8,7 @@
     bonnes-pratiques.md
     outils.md         versions, bibliothèques, commandes, avec sources datées
     controle.md       liste à passer avant de conclure
-  assets/             points de départ qui compilent
+  assets/             points de départ qui compilent ou s'exécutent
 ```
 
 ## Règles
@@ -19,4 +19,4 @@
 - Garder ce qu'un modèle ne fait pas déjà de lui-même. Une règle évidente se supprime.
 - Autonome : une skill tierce citée est facultative (« si elle est installée »).
 - Publiable : ni chemin personnel, ni nom, ni secret.
-- Un gabarit jamais compilé porte la mention « jamais compilé ».
+- Un gabarit jamais compilé ni exécuté porte la mention « jamais exécuté ».
